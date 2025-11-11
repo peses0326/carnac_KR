@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- Tab Headers -->
+  <data name="TabGeneral" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="TabKeyboard" xml:space="preserve">
+    <value>키보드</value>
+  </data>
+  <data name="TabMouse" xml:space="preserve">
+    <value>마우스</value>
+  </data>
+  <data name="TabAbout" xml:space="preserve">
+    <value>정보</value>
+  </data>
+
+  <!-- General Tab -->
+  <data name="TopOffset" xml:space="preserve">
+    <value>위쪽 오프셋</value>
+  </data>
+  <data name="BottomOffset" xml:space="preserve">
+    <value>아래쪽 오프셋</value>
+  </data>
+  <data name="LeftOffset" xml:space="preserve">
+    <value>왼쪽 오프셋</value>
+  </data>
+  <data name="RightOffset" xml:space="preserve">
+    <value>오른쪽 오프셋</value>
+  </data>
+  <data name="MaximumDisplayItems" xml:space="preserve">
+    <value>최대 표시 항목</value>
+  </data>
+  <data name="AutoUpdate" xml:space="preserve">
+    <value>자동 업데이트</value>
+  </data>
+  <data name="AutoUpdateDescription" xml:space="preserve">
+    <value>GitHub에서 자동으로 업데이트 확인 (프로그램 재시작 필요)</value>
+  </data>
+
+  <!-- Keyboard Tab -->
+  <data name="PopupTextWidth" xml:space="preserve">
+    <value>팝업 텍스트 너비</value>
+  </data>
+  <data name="PopupOpacity" xml:space="preserve">
+    <value>팝업 투명도</value>
+  </data>
+  <data name="PopupFadeDelay" xml:space="preserve">
+    <value>팝업 사라지는 시간 (초)</value>
+  </data>
+  <data name="FontSize" xml:space="preserve">
+    <value>글꼴 크기</value>
+  </data>
+  <data name="FontColour" xml:space="preserve">
+    <value>글꼴 색상</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>배경 색상</value>
+  </data>
+  <data name="ShortcutsOnly" xml:space="preserve">
+    <value>단축키만 표시</value>
+  </data>
+  <data name="ShortcutsOnlyDescription" xml:space="preserve">
+    <value>키맵 폴더에 등록된 키만 표시</value>
+  </data>
+  <data name="OnlyKeysWithModifiers" xml:space="preserve">
+    <value>조합키만 표시</value>
+  </data>
+  <data name="OnlyKeysWithModifiersDescription" xml:space="preserve">
+    <value>Ctrl, Shift, Alt 또는 Windows 키가 포함된 키만 표시</value>
+  </data>
+  <data name="ShowSpaceAsUnicode" xml:space="preserve">
+    <value>스페이스를 ␣로 표시</value>
+  </data>
+  <data name="ShowSpaceAsUnicodeDescription" xml:space="preserve">
+    <value>스페이스를 유니코드 문자 '␣'로 표시</value>
+  </data>
+  <data name="ShowApplicationIcon" xml:space="preserve">
+    <value>애플리케이션 아이콘 표시</value>
+  </data>
+  <data name="ShowApplicationIconDescription" xml:space="preserve">
+    <value>활성 애플리케이션의 아이콘 표시</value>
+  </data>
+  <data name="ProcessFilter" xml:space="preserve">
+    <value>프로세스 필터</value>
+  </data>
+  <data name="ProcessFilterDescription" xml:space="preserve">
+    <value>정규식과 일치하는 프로세스의 키만 표시</value>
+  </data>
+
+  <!-- Mouse Tab -->
+  <data name="ShowMouseClicks" xml:space="preserve">
+    <value>마우스 클릭 표시</value>
+  </data>
+  <data name="ShowClicksAsKeys" xml:space="preserve">
+    <value>클릭을 키로 표시</value>
+  </data>
+  <data name="ShowScrollAsKeys" xml:space="preserve">
+    <value>스크롤을 키로 표시</value>
+  </data>
+  <data name="MouseKeySize" xml:space="preserve">
+    <value>마우스 키 크기</value>
+  </data>
+  <data name="StartScale" xml:space="preserve">
+    <value>시작 크기</value>
+  </data>
+  <data name="StartBorder" xml:space="preserve">
+    <value>시작 테두리</value>
+  </data>
+  <data name="StartOpacity" xml:space="preserve">
+    <value>시작 투명도</value>
+  </data>
+  <data name="StopScale" xml:space="preserve">
+    <value>종료 크기</value>
+  </data>
+  <data name="StopBorder" xml:space="preserve">
+    <value>종료 테두리</value>
+  </data>
+  <data name="StopOpacity" xml:space="preserve">
+    <value>종료 투명도</value>
+  </data>
+  <data name="CircleFadeDelay" xml:space="preserve">
+    <value>원형 사라지는 시간 (밀리초)</value>
+  </data>
+  <data name="LeftClickColor" xml:space="preserve">
+    <value>왼쪽 클릭 색상</value>
+  </data>
+  <data name="RightClickColor" xml:space="preserve">
+    <value>오른쪽 클릭 색상</value>
+  </data>
+  <data name="ScrollClickColor" xml:space="preserve">
+    <value>스크롤 클릭 색상</value>
+  </data>
+  <data name="XButton1ClickColor" xml:space="preserve">
+    <value>확장 버튼1 클릭 색상</value>
+  </data>
+  <data name="XButton2ClickColor" xml:space="preserve">
+    <value>확장 버튼2 클릭 색상</value>
+  </data>
+
+  <!-- Buttons -->
+  <data name="ResetToDefaults" xml:space="preserve">
+    <value>기본값으로 재설정</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="VisitCarnacWebsite" xml:space="preserve">
+    <value>Carnac 웹사이트 방문</value>
+  </data>
+
+  <!-- About Tab -->
+  <data name="ACode52Project" xml:space="preserve">
+    <value>code52 프로젝트</value>
+  </data>
+  <data name="AProjectBy" xml:space="preserve">
+    <value>프로젝트 제작자</value>
+  </data>
+  <data name="CarnacUses" xml:space="preserve">
+    <value>Carnac 사용 라이브러리</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>버전 </value>
+  </data>
+
+  <!-- Language -->
+  <data name="Language" xml:space="preserve">
+    <value>언어</value>
+  </data>
+</root>
